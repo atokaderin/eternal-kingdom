@@ -10,509 +10,659 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap');
 
 :root {
-  --gold: #b99b62;
-  --green: #71866b;
-  --cream: #faf9f3;
-  --ink: #454c40;
+  --gold:#b99b62;
+  --green:#71866b;
+  --cream:#faf9f3;
+  --ink:#454c40;
 }
 
-* { box-sizing: border-box; }
+* { box-sizing:border-box; }
 
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
 }
 
 body {
-  margin: 0;
-  background: var(--cream);
-  color: var(--ink);
-  font-family: 'Noto Serif KR', serif;
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font-family:'Noto Serif KR',serif;
 }
 
 header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: rgba(250,249,243,.97);
-  border-bottom: 1px solid #dfd4b9;
-  padding: 15px 5%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-  flex-wrap: wrap;
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:rgba(250,249,243,.97);
+  border-bottom:1px solid #dfd4b9;
+  padding:15px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
 }
 
 .logo {
-  color: var(--gold);
-  font: 600 23px 'Cormorant Garamond', serif;
-  letter-spacing: 3px;
+  color:var(--gold);
+  font:600 23px 'Cormorant Garamond',serif;
+  letter-spacing:3px;
 }
 
 nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
 }
 
 nav a {
-  color: var(--ink);
-  text-decoration: none;
-  font-size: 12px;
-  letter-spacing: 1px;
+  color:var(--ink);
+  text-decoration:none;
+  font-size:12px;
+  letter-spacing:1px;
 }
 
-nav a:hover { color: var(--gold); }
+nav a:hover { color:var(--gold); }
 
 .hero {
-  min-height: 610px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 50px 20px;
+  min-height:610px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:50px 20px;
   background:
     linear-gradient(rgba(32,47,34,.34),rgba(32,47,34,.45)),
     url('https://images.unsplash.com/photo-1448375240586-882707db888b?w=1800')
     center/cover;
-  color: white;
+  color:white;
 }
 
 .hero .small {
-  font: 17px 'Cormorant Garamond', serif;
-  letter-spacing: 5px;
+  font:17px 'Cormorant Garamond',serif;
+  letter-spacing:5px;
 }
 
 .hero h1 {
-  font: 500 clamp(35px,7vw,75px) 'Cormorant Garamond', serif;
-  letter-spacing: 7px;
-  margin: 20px 0;
+  font:500 clamp(35px,7vw,75px) 'Cormorant Garamond',serif;
+  letter-spacing:7px;
+  margin:20px 0;
 }
 
 .hero p {
-  font-size: 13px;
-  line-height: 2.2;
-  letter-spacing: 2px;
+  font-size:13px;
+  line-height:2.2;
+  letter-spacing:2px;
 }
 
 .gold-line {
-  width: 100px;
-  height: 1px;
-  background: #e5cf9b;
-  margin: 18px auto;
+  width:100px;
+  height:1px;
+  background:#e5cf9b;
+  margin:18px auto;
 }
 
 .button {
-  display: inline-block;
-  margin-top: 25px;
-  padding: 13px 32px;
-  border: 1px solid #e2d1a9;
-  color: white;
-  text-decoration: none;
-  font-size: 12px;
-  letter-spacing: 2px;
-  transition: .3s;
+  display:inline-block;
+  margin-top:25px;
+  padding:13px 32px;
+  border:1px solid #e2d1a9;
+  color:white;
+  text-decoration:none;
+  font-size:12px;
+  letter-spacing:2px;
+  transition:.3s;
 }
 
-.button:hover { background: #b99b62; }
+.button:hover { background:#b99b62; }
 
 section {
-  padding: 90px 8%;
-  text-align: center;
+  padding:90px 8%;
+  text-align:center;
 }
 
 .section-label {
-  font: 15px 'Cormorant Garamond', serif;
-  color: var(--gold);
-  letter-spacing: 5px;
+  font:15px 'Cormorant Garamond',serif;
+  color:var(--gold);
+  letter-spacing:5px;
 }
 
 h2 {
-  font: 500 34px 'Cormorant Garamond', serif;
-  letter-spacing: 3px;
-  color: #786743;
-  margin: 12px 0;
+  font:500 34px 'Cormorant Garamond',serif;
+  letter-spacing:3px;
+  color:#786743;
+  margin:12px 0;
 }
 
 .description {
-  font-size: 13px;
-  line-height: 2.5;
-  color: #777b6c;
-  margin: 25px auto;
-  max-width: 650px;
+  font-size:13px;
+  line-height:2.5;
+  color:#777b6c;
+  margin:25px auto;
+  max-width:650px;
 }
 
-.world { background: #f1f0e8; }
+.world { background:#f1f0e8; }
 
 .world-box {
-  max-width: 800px;
-  margin: 40px auto 0;
-  padding: 35px;
-  border: 1px solid #d9cba9;
-  background: rgba(255,255,255,.6);
-  line-height: 2.3;
-  font-size: 13px;
+  max-width:800px;
+  margin:40px auto 0;
+  padding:35px;
+  border:1px solid #d9cba9;
+  background:rgba(255,255,255,.6);
+  line-height:2.3;
+  font-size:13px;
 }
 
-.race-grid, .character-grid {
-  max-width: 1000px;
-  margin: 40px auto 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 22px;
+.race-grid,
+.character-grid {
+  max-width:1000px;
+  margin:40px auto 0;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:22px;
 }
 
-.race-card, .character-card {
-  background: white;
-  border: 1px solid #e1d7c2;
-  padding: 30px 20px;
-  transition: .3s;
+.race-card,
+.character-card {
+  background:white;
+  border:1px solid #e1d7c2;
+  padding:30px 20px;
+  transition:.3s;
 }
 
-.race-card:hover, .character-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 25px #88754a18;
+.race-card:hover,
+.character-card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 10px 25px #88754a18;
 }
 
-.race-card h3, .character-card h3 {
-  color: var(--gold);
-  font-weight: 500;
-  font-size: 18px;
+.race-card h3,
+.character-card h3 {
+  color:var(--gold);
+  font-weight:500;
+  font-size:18px;
 }
 
-.race-card p, .character-card p {
-  font-size: 12px;
-  color: #777b6c;
-  line-height: 2.1;
+.race-card p,
+.character-card p {
+  font-size:12px;
+  color:#777b6c;
+  line-height:2.1;
 }
 
 .character-card .symbol {
-  font: 40px 'Cormorant Garamond', serif;
-  color: #c5ae7b;
+  font:40px 'Cormorant Garamond',serif;
+  color:#c5ae7b;
+}
+
+.character-card .role {
+  font-size:10px;
+  letter-spacing:2px;
+  color:var(--green);
 }
 
 /* 황실 명부 */
 
 .royal-entry {
-  max-width: 900px;
-  margin: 35px auto 0;
-  padding: 25px;
-  background: #fff;
-  border: 3px double #c7ad76;
+  max-width:900px;
+  margin:35px auto 0;
+  padding:25px;
+  background:#fff;
+  border:3px double #c7ad76;
 }
 
 .royal-entry summary {
-  cursor: pointer;
-  list-style: none;
-  color: #786743;
+  cursor:pointer;
+  list-style:none;
+  color:#786743;
 }
 
 .royal-entry summary::-webkit-details-marker {
-  display: none;
+  display:none;
 }
 
 .royal-entry summary:hover {
-  background: #faf9f3;
+  background:#faf9f3;
 }
 
 .royal-entry summary h3 {
-  font-weight: 500;
-  font-size: 23px;
+  font-weight:500;
+  font-size:23px;
 }
 
 .royal-entry .hint {
-  font-size: 12px;
-  color: #71866b;
+  font-size:12px;
+  color:#71866b;
 }
 
 .prince-tabs {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 25px 0;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:25px 0;
 }
 
-.prince-tabs button, .prince-next {
-  font: inherit;
-  font-size: 13px;
-  cursor: pointer;
-  padding: 10px 18px;
-  border: 1px solid #b99b62;
-  background: #fff;
-  color: #786743;
+.prince-tabs button,
+.prince-next {
+  font:inherit;
+  font-size:13px;
+  cursor:pointer;
+  padding:10px 18px;
+  border:1px solid #b99b62;
+  background:#fff;
+  color:#786743;
 }
 
 .prince-tabs button[aria-pressed="true"] {
-  background: #71866b;
-  color: white;
+  background:#71866b;
+  color:white;
 }
 
 .prince-profile {
-  max-width: 850px;
-  margin: auto;
-  padding: 25px;
-  background: #fff;
-  border: 1px solid #d9cba9;
-  line-height: 1.9;
+  max-width:850px;
+  margin:auto;
+  padding:25px;
+  background:#fff;
+  border:1px solid #d9cba9;
+  line-height:1.9;
 }
 
-.prince-profile[hidden] { display: none; }
+.prince-profile[hidden] { display:none; }
 
 .prince-profile img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 1px solid #e1d7c2;
-  margin-bottom: 20px;
+  display:block;
+  width:100%;
+  height:auto;
+  border:1px solid #e1d7c2;
+  margin-bottom:20px;
 }
 
 .prince-profile h3 {
-  color: #786743;
-  font-size: 24px;
-  margin-bottom: 0;
+  color:#786743;
+  font-size:24px;
+  margin-bottom:0;
 }
 
 .english-name {
-  color: #9b814d;
-  letter-spacing: 2px;
+  color:#9b814d;
+  letter-spacing:2px;
 }
 
 .prince-facts {
-  text-align: left;
-  background: #f5f4ec;
-  padding: 18px 25px;
-  margin: 20px 0;
-  font-size: 14px;
+  text-align:left;
+  background:#f5f4ec;
+  padding:18px 25px;
+  margin:20px 0;
+  font-size:14px;
 }
 
 .prince-profile p {
-  font-size: 14px;
-  line-height: 2.1;
+  font-size:14px;
+  line-height:2.1;
 }
 
 .prince-profile blockquote {
-  margin: 20px 0;
-  padding: 15px;
-  border-left: 3px solid #b99b62;
-  color: #786743;
-  background: #faf9f3;
-  font-size: 14px;
+  margin:20px 0;
+  padding:15px;
+  border-left:3px solid #b99b62;
+  color:#786743;
+  background:#faf9f3;
+  font-size:14px;
 }
 
-/* 제3황자 : 삭제된 기록 */
+/* 제3황자 기록 */
 
 .prince-profile.glitch {
-  position: relative;
-  overflow: hidden;
-  background: repeating-linear-gradient(
-    0deg, #170b0e 0px, #170b0e 3px,
-    #281016 4px, #170b0e 5px
+  position:relative;
+  overflow:hidden;
+  background:repeating-linear-gradient(
+    0deg,#170b0e 0px,#170b0e 3px,
+    #281016 4px,#170b0e 5px
   );
-  color: #e1b7bb;
-  border: 2px solid #812c3b;
-  box-shadow: inset 0 0 30px #6b1428;
+  color:#e1b7bb;
+  border:2px solid #812c3b;
+  box-shadow:inset 0 0 30px #6b1428;
 }
 
 .glitch .archive-label {
-  color: #e58a96;
-  font-size: 11px;
-  letter-spacing: 3px;
+  color:#e58a96;
+  font-size:11px;
+  letter-spacing:3px;
 }
 
 .glitch .erased {
-  position: relative;
-  display: inline-block;
-  color: #e64c62;
-  text-shadow: 2px 0 #720c20, -2px 0 #9e4054;
-  font-size: 30px;
-  letter-spacing: 5px;
-  animation: flicker 3s infinite;
+  position:relative;
+  display:inline-block;
+  color:#e64c62;
+  text-shadow:2px 0 #720c20,-2px 0 #9e4054;
+  font-size:30px;
+  letter-spacing:5px;
+  animation:flicker 3s infinite;
 }
 
 .glitch .erased::after {
-  content: "";
-  position: absolute;
-  left: -5%;
-  right: -5%;
-  top: 45%;
-  height: 5px;
-  background: #170b0e;
-  box-shadow: 5px 7px #561323, -4px -5px #39101a;
+  content:"";
+  position:absolute;
+  left:-5%;
+  right:-5%;
+  top:45%;
+  height:5px;
+  background:#170b0e;
+  box-shadow:5px 7px #561323,-4px -5px #39101a;
 }
 
 .glitch .prince-next {
-  background: #30131b;
-  color: #e1b7bb;
-  border-color: #812c3b;
+  background:#30131b;
+  color:#e1b7bb;
+  border-color:#812c3b;
 }
 
 .glitch .red-line {
-  border-top: 1px solid #812c3b;
-  padding-top: 18px;
+  border-top:1px solid #812c3b;
+  padding-top:18px;
 }
 
 @keyframes flicker {
-  0%, 92%, 100% { opacity: 1; }
-  93% { opacity: .35; transform: translateX(2px); }
-  95% { opacity: .8; transform: translateX(-2px); }
-  97% { opacity: .45; }
+  0%,92%,100% { opacity:1; }
+  93% { opacity:.35;transform:translateX(2px); }
+  95% { opacity:.8;transform:translateX(-2px); }
+  97% { opacity:.45; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .glitch .erased { animation: none; }
-  html { scroll-behavior: auto; }
+@media(prefers-reduced-motion:reduce) {
+  .glitch .erased { animation:none; }
+  html { scroll-behavior:auto; }
 }
 
-/* 황실 대표 인물 도감 */
+/* 황궁 메뉴 */
 
 .court-select {
-  cursor: pointer;
-  width: 100%;
-  font-family: inherit;
-  text-align: center;
-  background: #fff;
-  border: 1px solid #d9cba9;
-  padding: 25px 15px;
-  color: var(--ink);
-  transition: .3s;
+  width:100%;
+  cursor:pointer;
+  font-family:inherit;
+  text-align:center;
+  background:#fff;
+  border:1px solid #d9cba9;
+  padding:25px 15px;
+  color:var(--ink);
+  transition:.3s;
 }
 
 .court-select:hover,
 .court-select[aria-pressed="true"] {
-  background: #71866b;
-  color: white;
-  transform: translateY(-4px);
-  box-shadow: 0 8px 20px #88754a20;
+  background:#71866b;
+  color:white;
+  transform:translateY(-4px);
+  box-shadow:0 8px 20px #88754a20;
 }
 
 .court-select .symbol {
-  font-size: 38px;
-  color: #b99b62;
-  margin-bottom: 12px;
+  font-size:38px;
+  color:#b99b62;
+  margin-bottom:12px;
 }
 
 .court-select[aria-pressed="true"] .symbol {
-  color: #f3dfb5;
+  color:#f3dfb5;
+}
+
+.court-select h3 {
+  font-size:18px;
+  font-weight:500;
+  margin:8px 0;
+}
+
+.court-select p {
+  font-size:12px;
+  line-height:1.8;
 }
 
 .court-panel {
-  max-width: 1000px;
-  margin: 40px auto 0;
-  padding: 30px;
-  background: #fff;
-  border: 3px double #c7ad76;
+  max-width:1200px;
+  margin:35px auto;
+  padding:30px;
+  background:#fff;
+  border:3px double #c7ad76;
+  text-align:center;
 }
 
-.court-panel[hidden] { display: none; }
+.court-panel[hidden] { display:none; }
+
+.court-panel-title {
+  font:15px 'Cormorant Garamond',serif;
+  color:#b99b62;
+  letter-spacing:4px;
+  margin-bottom:10px;
+}
 
 .court-people {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
-  gap: 25px;
-  margin-top: 30px;
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:35px;
+  margin:35px auto 0;
+  max-width:820px;
 }
 
 .court-person {
-  padding: 15px;
-  background: #faf9f3;
-  border: 1px solid #e1d7c2;
-  text-align: left;
+  width:100%;
+  background:#faf9f3;
+  border:1px solid #e1d7c2;
+  padding:25px;
+  text-align:left;
 }
 
 .court-person img {
-  display: block;
-  width: 100%;
-  height: 390px;
-  object-fit: cover;
-  object-position: center top;
-  border: 1px solid #d9cba9;
-  margin-bottom: 20px;
-  background: #eeeae0;
+  width:100%;
+  height:560px;
+  object-fit:cover;
+  object-position:center top;
+  display:block;
+  margin-bottom:20px;
+  border:1px solid #d9cba9;
+  background:#eeeae0;
 }
 
 .court-person h3 {
-  color: #786743;
-  font-size: 23px;
-  font-weight: 500;
-  margin-bottom: 3px;
+  font-size:23px;
+  font-weight:500;
+  color:#786743;
+  margin-bottom:3px;
+}
+
+.court-person .english-name {
+  font:17px 'Cormorant Garamond',serif;
+  letter-spacing:3px;
 }
 
 .court-person .position {
-  color: #71866b;
-  font-size: 11px;
-  letter-spacing: 2px;
-  margin: 12px 0;
+  color:#71866b;
+  font-size:11px;
+  margin:12px 0;
+  letter-spacing:1px;
 }
 
 .court-person .facts {
-  background: #f1f0e8;
-  padding: 15px;
-  font-size: 12px;
-  line-height: 2.1;
-  margin: 15px 0;
+  background:#f1f0e8;
+  padding:15px;
+  font-size:12px;
+  line-height:2.1;
+  margin:15px 0;
 }
 
 .court-person .intro {
-  font-size: 13px;
-  line-height: 2.2;
-  color: #777b6c;
+  font-size:13px;
+  line-height:2.2;
+  color:#777b6c;
 }
 
 .court-person blockquote {
-  border-left: 3px solid #b99b62;
-  padding: 15px;
-  background: white;
-  color: #786743;
-  font-size: 13px;
-  line-height: 2;
-  margin: 18px 0 0;
+  border-left:2px solid #b99b62;
+  padding:12px;
+  background:#fff;
+  color:#786743;
+  font-size:12px;
+  line-height:2;
+  margin:18px 0 0;
 }
 
-@media(max-width:600px) {
-  .court-panel { padding: 15px; }
-  .court-person img { height: 320px; }
+/* 나라와 귀족 가문 */
+
+.detail-list {
+  display:grid;
+  grid-template-columns:1fr;
+  gap:35px;
+  margin:35px auto 0;
+}
+
+.detail-card {
+  padding:30px;
+  background:#faf9f3;
+  border:1px solid #e1d7c2;
+  text-align:left;
+}
+
+.detail-card h3 {
+  margin:8px 0;
+  color:#786743;
+  font-size:25px;
+  font-weight:500;
+}
+
+.detail-card .english-name {
+  font:19px 'Cormorant Garamond',serif;
+  letter-spacing:3px;
+  color:#9b814d;
+}
+
+.detail-card .detail-intro {
+  font-size:14px;
+  line-height:2.2;
+  color:#777b6c;
+}
+
+.detail-card .detail-facts {
+  margin:22px 0;
+  padding:18px 22px;
+  background:#f1f0e8;
+  font-size:13px;
+  line-height:2.2;
+}
+
+/* 모든 나라와 가문의 일러스트 가로 배치 */
+
+.detail-images {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+  width:100%;
+  margin:30px 0;
+}
+
+.detail-image-slot {
+  min-width:0;
+  width:100%;
+}
+
+.detail-image-slot img {
+  display:block;
+  width:100%;
+  height:650px;
+  object-fit:contain;
+  object-position:center;
+  border:1px solid #d9cba9;
+  background:#eeeae0;
+}
+
+.detail-image-slot .image-caption {
+  margin-top:15px;
+  text-align:center;
+  color:#9b814d;
+  font:17px 'Cormorant Garamond',serif;
+  letter-spacing:2px;
+}
+
+.country-card {
+  border-color:#d8d0bc;
+}
+
+.country-card .detail-images img {
+  height:650px;
 }
 
 /* 모집 안내 */
 
-.recruit { background: #eaece3; }
+.recruit { background:#eaece3; }
 
 .recruit-box {
-  max-width: 700px;
-  margin: 35px auto;
-  padding: 35px;
-  background: #fff;
-  border: 1px solid #d6c79f;
+  max-width:700px;
+  margin:35px auto;
+  padding:35px;
+  background:#fff;
+  border:1px solid #d6c79f;
 }
 
 .recruit-box button {
-  background: #8a967c;
-  color: white;
-  border: 0;
-  padding: 13px 30px;
-  font-family: inherit;
-  cursor: pointer;
+  background:#8a967c;
+  color:white;
+  border:0;
+  padding:13px 30px;
+  font-family:inherit;
+  cursor:pointer;
 }
 
 footer {
-  text-align: center;
-  padding: 45px 15px;
-  background: #edeade;
-  color: #8b815f;
-  font: 14px 'Cormorant Garamond', serif;
-  letter-spacing: 3px;
+  text-align:center;
+  padding:45px 15px;
+  background:#edeade;
+  color:#8b815f;
+  font:14px 'Cormorant Garamond',serif;
+  letter-spacing:3px;
+}
+
+/* 모바일에서도 가로 이미지 유지 */
+
+@media(max-width:700px) {
+  .court-panel { padding:15px; }
+  .court-person { padding:15px; }
+  .court-person img { height:420px; }
+  .detail-card { padding:16px; }
+
+  .detail-images {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    overflow-x:auto;
+    align-items:start;
+  }
+
+  .detail-image-slot {
+    min-width:0;
+  }
+
+  .detail-image-slot img,
+  .country-card .detail-images img {
+    width:100%;
+    height:460px;
+    object-fit:contain;
+  }
+
+  .detail-image-slot .image-caption {
+    font-size:12px;
+    letter-spacing:1px;
+  }
 }
 
 @media(max-width:600px) {
-  header { justify-content: center; }
-  nav { justify-content: center; gap: 12px; }
-  nav a { font-size: 10px; }
-  section { padding: 65px 6%; }
-  .royal-entry, .prince-profile { padding: 12px; }
-  .hero h1 { letter-spacing: 3px; }
+  header { justify-content:center; }
+  nav { justify-content:center;gap:12px; }
+  nav a { font-size:10px; }
+  section { padding:65px 6%; }
+  .royal-entry,.prince-profile { padding:12px; }
+  .hero h1 { letter-spacing:3px; }
 }
 </style>
 </head>
@@ -553,7 +703,6 @@ footer {
     서로 다른 두 종족은 하나의 황관 아래에서<br>
     평화로운 나날을 이어가고 있습니다.
   </p>
-
   <div class="world-box">
     <h3>✧ 파르테인 제국의 이야기 ✧</h3>
     이곳에는 아직 밝혀지지 않은 오래된 전설과<br>
@@ -571,32 +720,25 @@ footer {
     서로 다른 모습과 문화를 지녔지만<br>
     같은 하늘 아래 살아가는 두 종족.
   </p>
-
   <div class="race-grid">
     <div class="race-card">
       <h3>✧ HUMAN</h3>
       <p>인간</p>
-      <p>제국의 도시와 영지를 중심으로<br>
-      다양한 문화와 사회를 이루고 살아갑니다.</p>
+      <p>제국의 도시와 영지를 중심으로<br>다양한 문화와 사회를 이루고 살아갑니다.</p>
     </div>
-
     <div class="race-card">
       <h3>✧ ELF</h3>
       <p>엘프</p>
-      <p>자연과 마법에 친숙하며<br>
-      오래된 숲과 깊은 인연을 지닌 종족입니다.</p>
+      <p>자연과 마법에 친숙하며<br>오래된 숲과 깊은 인연을 지닌 종족입니다.</p>
     </div>
   </div>
 </section>
 
-<!-- 황실 명부 -->
 <section id="royal" class="world">
   <div class="section-label">IMPERIAL FAMILY</div>
   <h2>황실 명부</h2>
   <div class="gold-line"></div>
-  <p class="description">
-    파르테인 제국의 황자들을 소개합니다.
-  </p>
+  <p class="description">파르테인 제국의 황자들을 소개합니다.</p>
 
   <details class="royal-entry" id="royal-book">
     <summary>
@@ -606,88 +748,50 @@ footer {
       <p class="hint">황자 소개 열기 ▾</p>
     </summary>
 
-    <div class="prince-tabs" aria-label="황자 선택">
+    <div class="prince-tabs">
       <button type="button" data-prince="0" aria-pressed="true">제1황자</button>
       <button type="button" data-prince="1" aria-pressed="false">제2황자</button>
       <button type="button" data-prince="2" aria-pressed="false">제3황자</button>
     </div>
 
     <article class="prince-profile">
-      <img src="images/cian.webp" alt="제1황자 시안 파르테인 설정화">
+      <img src="cian.webp" alt="시안 파르테인">
       <div class="section-label">FIRST PRINCE</div>
       <h3>제1황자 — 시안 파르테인</h3>
       <div class="english-name">Cian Parteine</div>
-
       <div class="prince-facts">
         <b>신분</b>: 파르테인 제국의 제1황자<br>
         <b>성격 키워드</b>: 무뚝함, 무심함, 원칙주의자<br>
-        <b>좋아하는 것</b>: 작고 귀여운 동물, 진한 커피,
-        혀가 얼얼할 정도로 매운 음식<br>
+        <b>좋아하는 것</b>: 작고 귀여운 동물, 진한 커피, 혀가 얼얼할 정도로 매운 음식<br>
         <b>싫어하는 것</b>: 분수를 모르는 자, 지나치게 달콤한 음식
       </div>
-
-      <p>
-        흐트러짐 없는 태도와 냉담한 언행으로 황실 내에서도
-        쉽게 다가가기 어려운 인물.
-        불필요한 대화와 감정 소모를 꺼리며, 어떠한 상황에서도
-        자신의 원칙과 신념을 굽히지 않는다.
-      </p>
-
-      <p>
-        좀처럼 표정의 변화가 없지만, 의외로 작고 귀여운 동물에게는
-        한없이 관대한 모습을 보인다.
-      </p>
-
-      <blockquote>
-        “시안 파르테인. 자세한 용건은 집사에게 전하도록.”
-      </blockquote>
-
-      <button type="button" class="prince-next" data-prince="1">
-        제2황자 소개 →
-      </button>
+      <p>흐트러짐 없는 태도와 냉담한 언행으로 황실 내에서도 쉽게 다가가기 어려운 인물. 불필요한 대화와 감정 소모를 꺼리며, 어떠한 상황에서도 자신의 원칙과 신념을 굽히지 않는다.</p>
+      <p>좀처럼 표정의 변화가 없지만, 의외로 작고 귀여운 동물에게는 한없이 관대한 모습을 보인다.</p>
+      <blockquote>“시안 파르테인. 자세한 용건은 집사에게 전하도록.”</blockquote>
+      <button type="button" class="prince-next" data-prince="1">제2황자 소개 →</button>
     </article>
 
     <article class="prince-profile" hidden>
-      <img src="images/leon.webp" alt="제2황자 리온 파르테인 설정화">
+      <img src="leon.webp" alt="리온 파르테인">
       <div class="section-label">SECOND PRINCE</div>
       <h3>제2황자 — 리온 파르테인</h3>
       <div class="english-name">Leon Parteine</div>
-
       <div class="prince-facts">
         <b>신분</b>: 파르테인 제국의 제2황자<br>
         <b>성격 키워드</b>: 밝고 쾌활함, 부산스러움, 울보<br>
-        <b>좋아하는 것</b>: 괴담, 오컬트, 미지의 존재,
-        흥미진진한 사건<br>
+        <b>좋아하는 것</b>: 괴담, 오컬트, 미지의 존재, 흥미진진한 사건<br>
         <b>싫어하는 것</b>: 지루하고 반복적인 일상, 따분한 일정
       </div>
-
-      <p>
-        언제나 밝은 웃음과 넘치는 호기심으로 주변을
-        소란스럽게 만드는 황자.
-        신비로운 소문이나 기묘한 이야기를 발견하면
-        눈을 반짝이며 달려들곤 한다.
-      </p>
-
-      <p>
-        감정 표현이 풍부하고 눈물도 많아 툭하면 울먹이지만,
-        새로운 흥밋거리가 생기면 언제 그랬냐는 듯
-        금세 활기를 되찾는다.
-      </p>
-
-      <blockquote>
-        “리온 파르테인이에요! 편하게 리온이라고 불러주셔도 돼요!”
-      </blockquote>
-
+      <p>언제나 밝은 웃음과 넘치는 호기심으로 주변을 소란스럽게 만드는 황자. 신비로운 소문이나 기묘한 이야기를 발견하면 눈을 반짝이며 달려들곤 한다.</p>
+      <p>감정 표현이 풍부하고 눈물도 많아 툭하면 울먹이지만, 새로운 흥밋거리가 생기면 언제 그랬냐는 듯 금세 활기를 되찾는다.</p>
+      <blockquote>“리온 파르테인이에요! 편하게 리온이라고 불러주셔도 돼요!”</blockquote>
       <button type="button" class="prince-next" data-prince="0">← 제1황자</button>
       <button type="button" class="prince-next" data-prince="2">제3황자 기록 →</button>
     </article>
 
     <article class="prince-profile glitch" hidden>
       <div class="archive-label">IMPERIAL ARCHIVE / ERROR</div>
-      <h3 style="color:#e58a96;">
-        <span class="erased">제 3황자</span>
-      </h3>
-
+      <h3 style="color:#e58a96;"><span class="erased">제 3황자</span></h3>
       <p style="font-family:monospace;">
         ▓▓▓ 기록 복원 실패 ▓▓▓<br>
         성명: ███████<br>
@@ -695,145 +799,96 @@ footer {
         생존 여부: ████<br>
         기록 상태: 열람 제한
       </p>
-
       <div class="red-line">
         <p>……이런 황자가 있었던가?</p>
-        <p>
-          황실 명부의 마지막 장. 누군가 여러 번 지워 낸 이름 위로
-          붉은 잉크의 흔적만이 남아 있다.
-        </p>
+        <p>황실 명부의 마지막 장. 누군가 여러 번 지워 낸 이름 위로 붉은 잉크의 흔적만이 남아 있다.</p>
         <p>기록에 없는 자를 찾지 마시오.</p>
       </div>
-
-      <button type="button" class="prince-next" data-prince="1">
-        ← 이전 기록으로
-      </button>
+      <button type="button" class="prince-next" data-prince="1">← 이전 기록으로</button>
     </article>
   </details>
 </section>
 
-<!-- 황궁의 사람들 -->
 <section id="characters" class="world">
   <div class="section-label">THE IMPERIAL COURT</div>
   <h2>황궁의 사람들</h2>
   <div class="gold-line"></div>
-
   <p class="description">
-    파르테인 황실을 보좌하고 지키는 사람들.<br>
-    각자의 자리에서 황궁을 이끄는 대표 인물들을 소개합니다.<br>
-    직위를 선택하여 인물들의 기록을 열람해 보세요.
+    파르테인 황실을 보좌하는 이들부터 대륙 곳곳의 나라와 유서 깊은 귀족 가문까지.<br>
+    각 항목을 눌러 자세한 기록을 확인해 보세요.
   </p>
 
   <div class="character-grid">
-
-    <div class="character-card">
-      <div class="symbol">♕</div>
-      <h3>타국의 공주님들</h3>
-      <p>각기 다른 왕국에서 온 공주님들</p>
-    </div>
-
-    <button type="button" class="court-select"
-      data-court="servants" aria-pressed="false">
-      <div class="symbol">✧</div>
-      <h3>시종</h3>
-      <p>황실의 일상을 관리하는 사람들</p>
-      <p>VIEW CHARACTERS ↗</p>
+    <button type="button" class="court-select" data-court="servants" aria-pressed="false">
+      <div class="symbol">✧</div><h3>시종</h3>
+      <p>황실의 모든 업무를 보좌하는 이들</p><p>VIEW CHARACTERS ↗</p>
     </button>
 
-    <button type="button" class="court-select"
-      data-court="knights" aria-pressed="false">
-      <div class="symbol">⚔</div>
-      <h3>근위 기사</h3>
-      <p>황실의 명예와 안전을 지키는 사람들</p>
-      <p>VIEW CHARACTERS ↗</p>
+    <button type="button" class="court-select" data-court="knights" aria-pressed="false">
+      <div class="symbol">⚔</div><h3>근위 기사</h3>
+      <p>황실과 제국의 안전을 수호하는 이들</p><p>VIEW CHARACTERS ↗</p>
     </button>
 
-    <button type="button" class="court-select"
-      data-court="mages" aria-pressed="false">
-      <div class="symbol">❀</div>
-      <h3>궁정 마법사</h3>
-      <p>제국의 마법을 연구하는 사람들</p>
-      <p>VIEW CHARACTERS ↗</p>
+    <button type="button" class="court-select" data-court="mages" aria-pressed="false">
+      <div class="symbol">✧</div><h3>궁정 마법사</h3>
+      <p>제국의 마법과 신비를 연구하는 이들</p><p>VIEW CHARACTERS ↗</p>
     </button>
 
-    <div class="character-card">
-      <div class="symbol">♧</div>
-      <h3>귀족</h3>
-      <p>각자의 영지를 다스리는 가문들</p>
-    </div>
+    <button type="button" class="court-select" data-court="countries" aria-pressed="false">
+      <div class="symbol">♔</div><h3>나라</h3>
+      <p>대륙을 이루는 세 개의 국가</p><p>VIEW COUNTRIES ↗</p>
+    </button>
 
+    <button type="button" class="court-select" data-court="families" aria-pressed="false">
+      <div class="symbol">⚜</div><h3>귀족 가문</h3>
+      <p>오랜 역사와 권세를 지닌 명문가</p><p>VIEW NOBLE FAMILIES ↗</p>
+    </button>
   </div>
 
   <!-- 시종 -->
   <div class="court-panel" id="court-servants" hidden>
-    <div class="section-label">ROYAL HOUSEHOLD</div>
+    <div class="court-panel-title">ROYAL HOUSEHOLD</div>
     <h2>황실의 시종</h2>
     <p class="description">황실의 일상을 관리하고 보좌하는 두 사람.</p>
 
     <div class="court-people">
-
       <article class="court-person">
         <img src="towa.webp" alt="집사장 토와 일러스트">
         <h3>집사장 — 토와</h3>
         <div class="english-name">Towa</div>
-        <div class="position">IMPERIAL HEAD BUTLER</div>
-
+        <div class="position">PARTEINE IMPERIAL HEAD BUTLER</div>
         <div class="facts">
           <b>직위</b>: 파르테인 황실 전속 집사장<br>
           <b>성격 키워드</b>: 다정함, 상냥함, 너그러움, 능글맞음<br>
           <b>좋아하는 것</b>: 향긋한 홍차, 붉은 장미<br>
           <b>싫어하는 것</b>: 하얀색, 백합
         </div>
-
-        <p class="intro">
-          언제나 여유로운 미소를 머금고 있는 황실의 집사장.
-          부드럽고 정중한 태도로 누구에게나 친절하게 대하며,
-          웬만한 일에는 눈 하나 깜짝하지 않을 만큼 너그러운 성품을 지녔다.
-        </p>
-
-        <blockquote>
-          "황실 집사장, 토와라고 합니다.
-          앞으로 잘 부탁드리겠습니다.
-          후후, 너무 긴장하지 않으셔도 된답니다."
-        </blockquote>
+        <p class="intro">언제나 여유로운 미소를 머금고 있는 황실의 집사장. 부드럽고 정중한 태도로 누구에게나 친절하게 대하며, 웬만한 일에는 눈 하나 깜짝하지 않을 만큼 너그러운 성품을 지녔다.</p>
+        <blockquote>“황실 집사장, 토와라고 합니다. 앞으로 잘 부탁드리겠습니다. 후후, 너무 긴장하지 않으셔도 된답니다.”</blockquote>
       </article>
 
       <article class="court-person">
         <img src="el.webp" alt="하녀장 엘 일러스트">
         <h3>하녀장 — 엘</h3>
         <div class="english-name">El</div>
-        <div class="position">IMPERIAL HEAD MAID</div>
-
+        <div class="position">PARTEINE IMPERIAL HEAD MAID</div>
         <div class="facts">
           <b>직위</b>: 파르테인 황실 전속 하녀장<br>
           <b>성격 키워드</b>: 깐깐함, 냉정함, 엄격함, 츤데레<br>
           <b>좋아하는 것</b>: 일을 능숙하게 해내는 사람, 들꽃<br>
           <b>싫어하는 것</b>: 토와 집사장, 능글맞은 사람
         </div>
-
-        <p class="intro">
-          황실의 모든 시종과 하녀를 통솔하는 엄격한 하녀장.
-          흐트러진 옷매무새 하나도 용납하지 않을 만큼 깐깐하며,
-          언제나 빈틈없는 업무 처리와 철저한 규율을 중요하게 여긴다.
-          토와와는 사사건건 부딪히는 앙숙 관계.
-          능글맞은 그의 태도를 유독 못마땅하게 여긴다.
-        </p>
-
-        <blockquote>
-          "하녀장 엘입니다.
-          황실의 규율을 어기는 일이 없도록 주의해 주시지요.
-          잘 부탁드립니다."
-        </blockquote>
+        <p class="intro">황실의 모든 시종과 하녀를 통솔하는 엄격한 하녀장. 흐트러진 옷매무새 하나도 용납하지 않을 만큼 깐깐하며, 언제나 빈틈없는 업무 처리와 철저한 규율을 중요하게 여긴다. 토와와는 사사건건 부딪히는 앙숙 관계. 능글맞은 그의 태도를 유독 못마땅하게 여긴다.</p>
+        <blockquote>“하녀장 엘입니다. 황실의 규율을 어기는 일이 없도록 주의해 주시지요. 잘 부탁드립니다.”</blockquote>
       </article>
-
     </div>
   </div>
 
-  <!-- 근위 기사 -->
+  <!-- 기사단 -->
   <div class="court-panel" id="court-knights" hidden>
-    <div class="section-label">IMPERIAL KNIGHTS</div>
+    <div class="court-panel-title">IMPERIAL KNIGHTS</div>
     <h2>황실 기사단</h2>
-    <p class="description">황실의 명예와 제국의 평화를 수호하는 기사단.</p>
+    <p class="description">황실의 명예와 제국의 평화를 수호하는 기사들.</p>
 
     <div class="court-people">
       <article class="court-person">
@@ -841,34 +896,23 @@ footer {
         <h3>기사단장 — 베스</h3>
         <div class="english-name">Beth</div>
         <div class="position">IMPERIAL KNIGHT COMMANDER</div>
-
         <div class="facts">
           <b>직위</b>: 파르테인 제국 황실 기사단장<br>
           <b>성격 키워드</b>: 위압적, 엄격함, 냉철함, 스파르타<br>
           <b>좋아하는 것</b>: 검술 훈련, 체력 단련, 규율<br>
           <b>싫어하는 것</b>: 게으른 사람, 나태한 태도
         </div>
-
-        <p class="intro">
-          제국의 기사단을 이끄는 냉혹하고 엄격한 기사단장.
-          흔들림 없는 눈빛과 압도적인 존재감으로 주변을 장악하며,
-          사적인 감정보다는 임무와 책임을 우선시한다.
-        </p>
-
-        <blockquote>
-          "기사단장 베스라고 한다.
-          황실의 이름에 누가 되지 않도록,
-          부디 뒤처지지 않기를 바라지."
-        </blockquote>
+        <p class="intro">제국의 기사단을 이끄는 냉혹하고 엄격한 기사단장. 흔들림 없는 눈빛과 압도적인 존재감으로 주변을 장악하며, 사적인 감정보다는 임무와 책임을 우선시한다.</p>
+        <blockquote>“기사단장 베스라고 한다. 황실의 이름에 누가 되지 않도록, 부디 뒤처지지 않기를 바라지.”</blockquote>
       </article>
     </div>
   </div>
 
   <!-- 궁정 마법사 -->
   <div class="court-panel" id="court-mages" hidden>
-    <div class="section-label">IMPERIAL MAGIC</div>
+    <div class="court-panel-title">IMPERIAL MAGIC</div>
     <h2>궁정 마법사</h2>
-    <p class="description">제국의 마법과 신비를 연구하고 관리하는 이들.</p>
+    <p class="description">제국의 마법을 연구하고 관리하는 특별한 인물.</p>
 
     <div class="court-people">
       <article class="court-person">
@@ -876,39 +920,249 @@ footer {
         <h3>대마도사 — 밀러</h3>
         <div class="english-name">Miller</div>
         <div class="position">IMPERIAL GRAND ARCHMAGE</div>
-
         <div class="facts">
           <b>직위</b>: 파르테인 제국 궁정 마법사 대마도사<br>
           <b>성격 키워드</b>: 활발함, 산만함, 예측 불가능함, 기행<br>
           <b>좋아하는 것</b>: 운명, 솔직한 사람, 마법 연구!!<br>
           <b>싫어하는 것</b>: 거짓말, 위선적인 태도
         </div>
-
-        <p class="intro">
-          제국의 마법을 총괄하는 위대한 대마도사.
-          뛰어난 마법 실력과 방대한 지식을 지녔지만,
-          정작 본인의 일상은 그 누구보다 정신없고 예측하기 어렵다.
-          흥미로운 연구 주제만 발견하면 주변 상황은 안중에도 없이 몰두한다.
-        </p>
-
-        <blockquote>
-          "으아아아각!! 어라? 새로 오신 마법사님?!
-          우와, 반가워요!! 저는 밀러예요!
-          어... 그러니까, 여기 궁정 마법사들의 주인...?
-          아니, 대표...? 음! 아무튼 대마도사랍니다!!"
-        </blockquote>
+        <p class="intro">제국의 마법을 총괄하는 위대한 대마도사. 뛰어난 마법 실력과 방대한 지식을 지녔지만, 정작 본인의 일상은 그 누구보다 정신없고 예측하기 어렵다. 흥미로운 연구 주제만 발견하면 주변 상황은 안중에도 없이 몰두한다.</p>
+        <blockquote>“으아아아각!! 어라? 새로 오신 마법사님?! 우와, 반가워요!! 저는 밀러예요! 어... 그러니까, 여기 궁정 마법사들의 주인...? 아니, 대표...? 음! 아무튼 대마도사랍니다!!”</blockquote>
       </article>
     </div>
   </div>
 
+  <!-- 나라 -->
+  <div class="court-panel" id="court-countries" hidden>
+    <div class="court-panel-title">THE THREE NATIONS</div>
+    <h2>대륙의 세 나라</h2>
+    <p class="description">각기 다른 역사와 문화를 지닌 세 국가.</p>
+
+    <div class="detail-list">
+
+      <!-- 에델바인 제국 -->
+      <article class="detail-card country-card">
+        <div class="court-panel-title">EDELWEISS EMPIRE</div>
+        <h3>에델바인 제국</h3>
+        <p class="detail-intro">“찬란한 백은의 제국, 영원한 영광이 깃든 땅.”</p>
+
+        <div class="detail-images">
+          <div class="detail-image-slot">
+            <img src="a.png" alt="에델바인 제국 나라 배경">
+            <div class="image-caption">에델바인 제국 나라</div>
+          </div>
+          <div class="detail-image-slot">
+            <img src="ed.webp" alt="황제 카이엘 바인">
+            <div class="image-caption">에델바인 제국 황제 — 카이엘 바인</div>
+          </div>
+        </div>
+
+        <div class="detail-facts">
+          <b>국명</b>: 에델바인 제국 (Edelweiss Empire)<br>
+          <b>통치자</b>: 카이엘 바인<br>
+          <b>국가 상징</b>: 백합<br>
+          <b>국가 색상</b>: 백색<br>
+          <b>기후</b>: 사계절이 뚜렷하며 겨울이 길고 눈이 많이 내림<br>
+          <b>주요 산업</b>: 마법, 보석 세공, 예술, 귀금속, 무역
+        </div>
+
+        <h3>국가 소개</h3>
+        <p class="detail-intro">
+          대륙 북부에 자리 잡은 유서 깊은 제국.<br>
+          새하얀 대리석 궁전과 은빛 첨탑, 백합이 가득한 정원으로 유명하다.<br>
+          오랜 역사를 자랑하는 학술 기관과 황실 마법 연구소가 존재한다.<br>
+          매년 겨울에는 황궁에서 성대한 겨울 무도회가 열린다.
+        </p>
+      </article>
+
+      <!-- 아르카디아 왕국 -->
+      <article class="detail-card country-card">
+        <div class="court-panel-title">ARCADIA KINGDOM</div>
+        <h3>아르카디아 왕국</h3>
+        <p class="detail-intro">“붉은 달 아래, 천 년의 역사가 잠들다.”</p>
+
+        <div class="detail-images">
+          <div class="detail-image-slot">
+            <img src="ar.png" alt="아르카디아 왕국 나라 배경">
+            <div class="image-caption">아르카디아 왕국 나라</div>
+          </div>
+          <div class="detail-image-slot">
+            <img src="ark.webp" alt="국왕 쿠로사키 아키라">
+            <div class="image-caption">아르카디아 왕국 국왕 — 쿠로사키 아키라</div>
+          </div>
+        </div>
+
+        <div class="detail-facts">
+          <b>국명</b>: 아르카디아 왕국 (Arcadia Kingdom)<br>
+          <b>통치자</b>: 쿠로사키 아키라<br>
+          <b>국가 상징</b>: 붉은 달<br>
+          <b>국가 색상</b>: 붉은 색<br>
+          <b>기후</b>: 온화하며 봄과 가을이 길고 사계절이 뚜렷함<br>
+          <b>주요 산업</b>: 차, 도자기, 비단, 약초, 전통 공예
+        </div>
+
+        <h3>국가 소개</h3>
+        <p class="detail-intro">
+          대륙 동부에 자리 잡은 동양풍의 왕국.<br>
+          붉은 단풍과 벚꽃이 어우러진 아름다운 자연, 산맥을 따라 세워진 거대한 궁전과 수많은 전통 사찰이 특징이다.<br>
+          오래전부터 신과 정령을 숭배하는 문화가 이어져 왔으며, 왕실에는 대대로 전해지는 고대 의식과 비밀스러운 기록들이 존재한다.<br>
+          밤이 되면 거리마다 붉은 등불이 켜지고, 매년 보름달이 뜨는 날에는 왕궁에서 달맞이 축제가 열린다.
+        </p>
+      </article>
+
+      <!-- 발테르 왕국 -->
+      <article class="detail-card country-card">
+        <div class="court-panel-title">VALTER KINGDOM</div>
+        <h3>발테르 왕국</h3>
+        <p class="detail-intro">“끝없이 펼쳐진 하늘과 바다, 자유의 왕국.”</p>
+
+        <div class="detail-images">
+          <div class="detail-image-slot">
+            <img src="b.png" alt="발테르 왕국 나라 배경">
+            <div class="image-caption">발테르 왕국 나라</div>
+          </div>
+          <div class="detail-image-slot">
+            <img src="br.webp" alt="여왕 아리아나 발테르">
+            <div class="image-caption">발테르 왕국 여왕 — 아리아나 발테르</div>
+          </div>
+        </div>
+
+        <div class="detail-facts">
+          <b>국명</b>: 발테르 왕국 (Valter Kingdom)<br>
+          <b>통치자</b>: 아리아나 발테르<br>
+          <b>국가 상징</b>: 푸른 고래<br>
+          <b>국가 색상</b>: 하늘색<br>
+          <b>기후</b>: 따뜻하고 온화하며 해안 지역은 바닷바람이 풍부함<br>
+          <b>주요 산업</b>: 해상 무역, 조선업, 어업, 항해술, 진주와 보석
+        </div>
+
+        <h3>국가 소개</h3>
+        <p class="detail-intro">
+          대륙 서부의 광활한 해안선을 따라 자리 잡은 해양 왕국.<br>
+          하늘색 지붕과 하얀 대리석으로 지어진 아름다운 도시들이 바다를 따라 펼쳐져 있으며, 거대한 항구에는 세계 각국의 무역선이 드나든다.<br>
+          뛰어난 항해술과 조선 기술을 보유하고 있어 대륙의 해상 교역을 주도한다.<br>
+          현재는 아리아나 여왕이 왕국을 통치하고 있으며, 신분보다는 능력과 실적을 중요하게 여기는 문화가 발달했다. 매년 여름에는 대규모 해양 축제가 개최된다.
+        </p>
+      </article>
+    </div>
+  </div>
+
+  <!-- 귀족 가문 -->
+  <div class="court-panel" id="court-families" hidden>
+    <div class="court-panel-title">NOBLE HOUSES</div>
+    <h2>대륙의 귀족 가문</h2>
+    <p class="description">각 나라에서 오랜 역사와 영향력을 이어 온 명문 귀족가.</p>
+
+    <div class="detail-list">
+
+      <!-- 로젠하르트 공작가 -->
+      <article class="detail-card">
+        <div class="court-panel-title">ROZENHART DUCHY</div>
+        <h3>로젠하르트 공작가</h3>
+
+        <div class="detail-images">
+          <div class="detail-image-slot">
+            <img src="ROZENHART.png" alt="로젠하르트 공작가 배경">
+            <div class="image-caption">로젠하르트 가문</div>
+          </div>
+          <div class="detail-image-slot">
+            <img src="re.webp" alt="가주 아르망 로젠하르트">
+            <div class="image-caption">로젠하르트 가주 — 아르망 로젠하르트</div>
+          </div>
+        </div>
+
+        <div class="detail-facts">
+          <b>국가</b>: 에델바인 제국<br>
+          <b>가문명</b>: 로젠하르트 공작가<br>
+          <b>가주</b>: 아르망 로젠하르트<br>
+          <b>가문 상징</b>: 은빛 장미<br>
+          <b>가문 색상</b>: 은색, 연보라<br>
+          <b>가문 문장</b>: 가시가 감긴 은빛 장미<br>
+          <b>가훈</b>: “고결함은 결코 꺾이지 않는다.”
+        </div>
+
+        <h3>가문 특징</h3>
+        <p class="detail-intro">
+          대대로 황실의 외척을 배출해 온 유서 깊은 공작가.<br>
+          아름답고 우아한 외관과 달리 냉철한 정치적 판단력을 지녔다.<br>
+          사교계에서는 가장 영향력 있는 가문으로 손꼽힌다.
+        </p>
+      </article>
+
+      <!-- 쿠로사키 백작가 -->
+      <article class="detail-card">
+        <div class="court-panel-title">KUROSAKI HOUSE</div>
+        <h3>쿠로사키 백작가</h3>
+
+        <div class="detail-images">
+          <div class="detail-image-slot">
+            <img src="KUROSAKI.png" alt="쿠로사키 백작가 배경">
+            <div class="image-caption">쿠로사키 가문</div>
+          </div>
+          <div class="detail-image-slot">
+            <img src="ku.webp" alt="가주 쿠로사키 렌">
+            <div class="image-caption">쿠로사키 가주 — 쿠로사키 렌</div>
+          </div>
+        </div>
+
+        <div class="detail-facts">
+          <b>국가</b>: 아르카디아 왕국<br>
+          <b>가문명</b>: 쿠로사키 백작가<br>
+          <b>가주</b>: 쿠로사키 렌<br>
+          <b>가문 상징</b>: 붉은 달<br>
+          <b>가문 색상</b>: 흑색, 진홍색, 금색<br>
+          <b>가문 문장</b>: 붉은 달 아래 피어난 흑매화<br>
+          <b>가훈</b>: “침묵 속에서 진실을 지켜라.”
+        </div>
+
+        <h3>가문 특징</h3>
+        <p class="detail-intro">
+          왕국의 그림자라 불리는 가문.<br>
+          대대로 왕실의 비밀과 고대 문헌을 관리해 왔다.<br>
+          외부와의 교류가 적으며 가문의 역사와 관련된 비밀이 많다.
+        </p>
+      </article>
+
+      <!-- 아르젠티아 후작가 -->
+      <article class="detail-card">
+        <div class="court-panel-title">ARGENTIA MARQUISATE</div>
+        <h3>아르젠티아 후작가</h3>
+
+        <div class="detail-images">
+          <div class="detail-image-slot">
+            <img src="ARGENTIA.png" alt="아르젠티아 후작가 배경">
+            <div class="image-caption">아르젠티아 가문</div>
+          </div>
+          <div class="detail-image-slot">
+            <img src="are.webp" alt="가주 루시안 아르젠티아">
+            <div class="image-caption">아르젠티아 가주 — 루시안 아르젠티아</div>
+          </div>
+        </div>
+
+        <div class="detail-facts">
+          <b>국가</b>: 발테르 왕국<br>
+          <b>가문명</b>: 아르젠티아 후작가<br>
+          <b>가주</b>: 루시안 아르젠티아<br>
+          <b>가문 상징</b>: 푸른 고래<br>
+          <b>가문 색상</b>: 청색, 백색, 금색<br>
+          <b>가문 문장</b>: 별빛 아래 헤엄치는 푸른 고래<br>
+          <b>가훈</b>: “바다는 모든 진실을 기억한다.”
+        </div>
+
+        <h3>가문 특징</h3>
+        <p class="detail-intro">
+          대륙 최대의 해상 무역권을 장악한 부유한 후작가.<br>
+          막대한 재력과 해군력을 보유하고 있으며, 다른 국가들과의 외교 및 무역에도 깊이 관여한다.
+        </p>
+      </article>
+    </div>
+  </div>
 </section>
 
-<!-- 모집 안내 -->
 <section id="recruit" class="recruit">
   <div class="section-label">NEW BEGINNING</div>
   <h2>새로운 인물을 기다립니다</h2>
   <div class="gold-line"></div>
-
   <div class="recruit-box">
     <p class="description">
       이 제국의 이야기에 함께할 준비가 되셨나요?<br>
@@ -929,47 +1183,49 @@ footer {
 
 <script>
 (() => {
-  const book = document.getElementById('royal-book');
-  const profiles = book.querySelectorAll('.prince-profile');
-  const tabs = book.querySelectorAll('.prince-tabs button');
+  const book=document.getElementById('royal-book');
+  const profiles=book.querySelectorAll('.prince-profile');
+  const tabs=book.querySelectorAll('.prince-tabs button');
 
-  book.querySelectorAll('button[data-prince]').forEach(button => {
-    button.addEventListener('click', () => {
-      const index = Number(button.dataset.prince);
+  book.querySelectorAll('button[data-prince]').forEach(button=>{
+    button.addEventListener('click',()=>{
+      const index=Number(button.dataset.prince);
 
-      profiles.forEach((profile, i) => {
-        profile.hidden = i !== index;
+      profiles.forEach((profile,i)=>{
+        profile.hidden=i!==index;
       });
 
-      tabs.forEach((tab, i) => {
-        tab.setAttribute('aria-pressed', String(i === index));
-      });
-    });
-  });
-
-  // 황궁 대표 인물 선택 기능
-  document.querySelectorAll('.court-select').forEach(button => {
-    button.addEventListener('click', () => {
-      const name = button.dataset.court;
-
-      document.querySelectorAll('.court-panel').forEach(panel => {
-        panel.hidden = panel.id !== 'court-' + name;
-      });
-
-      document.querySelectorAll('.court-select').forEach(item => {
-        item.setAttribute(
-          'aria-pressed',
-          String(item === button)
-        );
-      });
-
-      document.getElementById('court-' + name).scrollIntoView({
-        behavior: 'smooth',
-        block: 'start'
+      tabs.forEach((tab,i)=>{
+        tab.setAttribute('aria-pressed',String(i===index));
       });
     });
   });
+})();
+</script>
 
+<script>
+(() => {
+  const buttons=document.querySelectorAll('.court-select');
+  const panels=document.querySelectorAll('.court-panel');
+
+  buttons.forEach(button=>{
+    button.addEventListener('click',()=>{
+      const selected=button.dataset.court;
+
+      panels.forEach(panel=>{
+        panel.hidden=panel.id!=='court-'+selected;
+      });
+
+      buttons.forEach(item=>{
+        item.setAttribute('aria-pressed',String(item===button));
+      });
+
+      document.getElementById('court-'+selected).scrollIntoView({
+        behavior:'smooth',
+        block:'start'
+      });
+    });
+  });
 })();
 </script>
 

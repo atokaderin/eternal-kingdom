@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE ETERNAL KINGDOM</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap');
+
+:root {
+  --gold: #b99b62;
+  --green: #71866b;
+  --cream: #faf9f3;
+  --ink: #454c40;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Noto Serif KR', serif;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(250,249,243,.97);
+  border-bottom: 1px solid #dfd4b9;
+  padding: 15px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  color: var(--gold);
+  font: 600 23px 'Cormorant Garamond', serif;
+  letter-spacing: 3px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+nav a:hover { color: var(--gold); }
+
+.hero {
+  min-height: 610px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 50px 20px;
+  background:
+    linear-gradient(rgba(32,47,34,.34),rgba(32,47,34,.45)),
+    url('https://images.unsplash.com/photo-1448375240586-882707db888b?w=1800')
+    center/cover;
+  color: white;
+}
+
+.hero .small {
+  font: 17px 'Cormorant Garamond', serif;
+  letter-spacing: 5px;
+}
+
+.hero h1 {
+  font: 500 clamp(35px,7vw,75px) 'Cormorant Garamond', serif;
+  letter-spacing: 7px;
+  margin: 20px 0;
+}
+
+.hero p {
+  font-size: 13px;
+  line-height: 2.2;
+  letter-spacing: 2px;
+}
+
+.gold-line {
+  width: 100px;
+  height: 1px;
+  background: #e5cf9b;
+  margin: 18px auto;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 32px;
+  border: 1px solid #e2d1a9;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.button:hover { background: #b99b62; }
+
+section {
+  padding: 90px 8%;
+  text-align: center;
+}
+
+.section-label {
+  font: 15px 'Cormorant Garamond', serif;
+  color: var(--gold);
+  letter-spacing: 5px;
+}
+
+h2 {
+  font: 500 34px 'Cormorant Garamond', serif;
+  letter-spacing: 3px;
+  color: #786743;
+  margin: 12px 0;
+}
+
+.description {
+  font-size: 13px;
+  line-height: 2.5;
+  color: #777b6c;
+  margin: 25px auto;
+  max-width: 650px;
+}
+
+.world { background: #f1f0e8; }
+
+.world-box {
+  max-width: 800px;
+  margin: 40px auto 0;
+  padding: 35px;
+  border: 1px solid #d9cba9;
+  background: rgba(255,255,255,.6);
+  line-height: 2.3;
+  font-size: 13px;
+}
+
+.race-grid, .character-grid {
+  max-width: 1000px;
+  margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+
+.race-card, .character-card {
+  background: white;
+  border: 1px solid #e1d7c2;
+  padding: 30px 20px;
+  transition: .3s;
+}
+
+.race-card:hover, .character-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px #88754a18;
+}
+
+.race-card h3, .character-card h3 {
+  color: var(--gold);
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.race-card p, .character-card p {
+  font-size: 12px;
+  color: #777b6c;
+  line-height: 2.1;
+}
+
+.character-card .symbol {
+  font: 40px 'Cormorant Garamond', serif;
+  color: #c5ae7b;
+}
+
+.character-card .role {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--green);
+}
+
+/* 황실 명부 */
+.royal-entry {
+  max-width: 900px;
+  margin: 35px auto 0;
+  padding: 25px;
+  background: #fff;
+  border: 3px double #c7ad76;
+}
+
+.royal-entry summary {
+  cursor: pointer;
+  list-style: none;
+  color: #786743;
+}
+
+.royal-entry summary::-webkit-details-marker {
+  display: none;
+}
+
+.royal-entry summary:hover {
+  background: #faf9f3;
+}
+
+.royal-entry summary h3 {
+  font-weight: 500;
+  font-size: 23px;
+}
+
+.royal-entry .hint {
+  font-size: 12px;
+  color: #71866b;
+}
+
+.prince-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 25px 0;
+}
+
+.prince-tabs button, .prince-next {
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 10px 18px;
+  border: 1px solid #b99b62;
+  background: #fff;
+  color: #786743;
+}
+
+.prince-tabs button[aria-pressed="true"] {
+  background: #71866b;
+  color: white;
+}
+
+.prince-profile {
+  max-width: 850px;
+  margin: auto;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #d9cba9;
+  line-height: 1.9;
+}
+
+.prince-profile[hidden] { display: none; }
+
+.prince-profile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e1d7c2;
+  margin-bottom: 20px;
+}
+
+.prince-profile h3 {
+  color: #786743;
+  font-size: 24px;
+  margin-bottom: 0;
+}
+
+.english-name {
+  color: #9b814d;
+  letter-spacing: 2px;
+}
+
+.prince-facts {
+  text-align: left;
+  background: #f5f4ec;
+  padding: 18px 25px;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.prince-profile p {
+  font-size: 14px;
+  line-height: 2.1;
+}
+
+.prince-profile blockquote {
+  margin: 20px 0;
+  padding: 15px;
+  border-left: 3px solid #b99b62;
+  color: #786743;
+  background: #faf9f3;
+  font-size: 14px;
+}
+
+/* 제3황자 : 삭제된 기록 */
+.prince-profile.glitch {
+  position: relative;
+  overflow: hidden;
+  background: repeating-linear-gradient(
+    0deg, #170b0e 0px, #170b0e 3px,
+    #281016 4px, #170b0e 5px
+  );
+  color: #e1b7bb;
+  border: 2px solid #812c3b;
+  box-shadow: inset 0 0 30px #6b1428;
+}
+
+.glitch .archive-label {
+  color: #e58a96;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.glitch .erased {
+  position: relative;
+  display: inline-block;
+  color: #e64c62;
+  text-shadow: 2px 0 #720c20, -2px 0 #9e4054;
+  font-size: 30px;
+  letter-spacing: 5px;
+  animation: flicker 3s infinite;
+}
+
+.glitch .erased::after {
+  content: "";
+  position: absolute;
+  left: -5%;
+  right: -5%;
+  top: 45%;
+  height: 5px;
+  background: #170b0e;
+  box-shadow: 5px 7px #561323, -4px -5px #39101a;
+}
+
+.glitch .prince-next {
+  background: #30131b;
+  color: #e1b7bb;
+  border-color: #812c3b;
+}
+
+.glitch .red-line {
+  border-top: 1px solid #812c3b;
+  padding-top: 18px;
+}
+
+@keyframes flicker {
+  0%, 92%, 100% { opacity: 1; }
+  93% { opacity: .35; transform: translateX(2px); }
+  95% { opacity: .8; transform: translateX(-2px); }
+  97% { opacity: .45; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glitch .erased { animation: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* 모집 안내 */
+.recruit { background: #eaece3; }
+
+.recruit-box {
+  max-width: 700px;
+  margin: 35px auto;
+  padding: 35px;
+  background: #fff;
+  border: 1px solid #d6c79f;
+}
+
+.recruit-box button {
+  background: #8a967c;
+  color: white;
+  border: 0;
+  padding: 13px 30px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 45px 15px;
+  background: #edeade;
+  color: #8b815f;
+  font: 14px 'Cormorant Garamond', serif;
+  letter-spacing: 3px;
+}
+
+@media(max-width:600px) {
+  header { justify-content: center; }
+  nav { justify-content: center; gap: 12px; }
+  nav a { font-size: 10px; }
+  section { padding: 65px 6%; }
+  .royal-entry, .prince-profile { padding: 12px; }
+  .hero h1 { letter-spacing: 3px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✧ ETERNAL KINGDOM</div>
+  <nav>
+    <a href="#main">MAIN</a>
+    <a href="#world">WORLD</a>
+    <a href="#races">RACES</a>
+    <a href="#royal">ROYAL</a>
+    <a href="#characters">COURT</a>
+    <a href="#recruit">RECRUIT</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero" id="main">
+  <div class="small">✧ THE LAND OF ETERNAL SPRING ✧</div>
+  <h1>ETERNAL KINGDOM</h1>
+  <div class="gold-line"></div>
+  <p>
+    인간과 엘프가 함께 살아가는 영원한 숲의 제국.<br>
+    당신을 이곳, 새로운 이야기의 시작으로 초대합니다.
+  </p>
+  <a href="#world" class="button">ENTER THE KINGDOM</a>
+</div>
+
+<section id="world" class="world">
+  <div class="section-label">THE WORLD</div>
+  <h2>세계관</h2>
+  <div class="gold-line"></div>
+  <p class="description">
+    오랜 세월 동안 숲과 인간의 도시가 공존해 온 제국.<br>
+    서로 다른 두 종족은 하나의 황관 아래에서<br>
+    평화로운 나날을 이어가고 있습니다.
+  </p>
+
+  <div class="world-box">
+    <h3>✧ 파르테인 제국의 이야기 ✧</h3>
+    이곳에는 아직 밝혀지지 않은 오래된 전설과<br>
+    숲속에 잠들어 있는 신비로운 마법이 존재합니다.<br><br>
+    황궁의 화려한 무도회부터 고요한 엘프의 숲까지.<br>
+    이 제국의 이야기는 당신의 등장으로 새롭게 시작됩니다.
+  </div>
+</section>
+
+<section id="races">
+  <div class="section-label">THE PEOPLE</div>
+  <h2>두 개의 종족</h2>
+  <div class="gold-line"></div>
+  <p class="description">
+    서로 다른 모습과 문화를 지녔지만<br>
+    같은 하늘 아래 살아가는 두 종족.
+  </p>
+
+  <div class="race-grid">
+    <div class="race-card">
+      <h3>✧ HUMAN</h3>
+      <p>인간</p>
+      <p>제국의 도시와 영지를 중심으로<br>
+      다양한 문화와 사회를 이루고 살아갑니다.</p>
+    </div>
+
+    <div class="race-card">
+      <h3>✧ ELF</h3>
+      <p>엘프</p>
+      <p>자연과 마법에 친숙하며<br>
+      오래된 숲과 깊은 인연을 지닌 종족입니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 황실 명부 -->
+<section id="royal" class="world">
+  <div class="section-label">IMPERIAL FAMILY</div>
+  <h2>황실 명부</h2>
+  <div class="gold-line"></div>
+  <p class="description">
+    파르테인 제국의 황자들을 소개합니다.
+  </p>
+
+  <details class="royal-entry" id="royal-book">
+    <summary>
+      <div style="font-size:42px;">♔</div>
+      <div class="section-label">HOUSE PARTEINE</div>
+      <h3>파르테인 황실</h3>
+      <p class="hint">황자 소개 열기 ▾</p>
+    </summary>
+
+    <div class="prince-tabs" aria-label="황자 선택">
+      <button type="button" data-prince="0"
+        aria-pressed="true">제1황자</button>
+      <button type="button" data-prince="1"
+        aria-pressed="false">제2황자</button>
+      <button type="button" data-prince="2"
+        aria-pressed="false">제3황자</button>
+    </div>
+
+    <!-- 제1황자 시안 파르테인 -->
+    <article class="prince-profile">
+      <img src="images/cian.webp"
+        alt="제1황자 시안 파르테인 설정화">
+
+      <div class="section-label">FIRST PRINCE</div>
+      <h3>제1황자 — 시안 파르테인</h3>
+      <div class="english-name">Cian Parteine</div>
+
+      <div class="prince-facts">
+        <b>신분</b>: 파르테인 제국의 제1황자<br>
+        <b>성격 키워드</b>: 무뚝함, 무심함, 원칙주의자<br>
+        <b>좋아하는 것</b>: 작고 귀여운 동물, 진한 커피,
+        혀가 얼얼할 정도로 매운 음식<br>
+        <b>싫어하는 것</b>: 분수를 모르는 자, 지나치게 달콤한 음식
+      </div>
+
+      <p>
+        흐트러짐 없는 태도와 냉담한 언행으로 황실 내에서도
+        쉽게 다가가기 어려운 인물.
+
+        불필요한 대화와 감정 소모를 꺼리며, 어떠한 상황에서도
+        자신의 원칙과 신념을 굽히지 않는다.
+      </p>
+
+      <p>
+        좀처럼 표정의 변화가 없지만, 의외로 작고 귀여운 동물에게는
+        한없이 관대한 모습을 보인다.
+      </p>
+
+      <blockquote>
+        “시안 파르테인. 자세한 용건은 집사에게 전하도록.”
+      </blockquote>
+
+      <button type="button" class="prince-next" data-prince="1">
+        제2황자 소개 →
+      </button>
+    </article>
+
+    <!-- 제2황자 리온 파르테인 -->
+    <article class="prince-profile" hidden>
+      <img src="images/leon.webp"
+        alt="제2황자 리온 파르테인 설정화">
+
+      <div class="section-label">SECOND PRINCE</div>
+      <h3>제2황자 — 리온 파르테인</h3>
+      <div class="english-name">Leon Parteine</div>
+
+      <div class="prince-facts">
+        <b>신분</b>: 파르테인 제국의 제2황자<br>
+        <b>성격 키워드</b>: 밝고 쾌활함, 부산스러움, 울보<br>
+        <b>좋아하는 것</b>: 괴담, 오컬트, 미지의 존재,
+        흥미진진한 사건<br>
+        <b>싫어하는 것</b>: 지루하고 반복적인 일상, 따분한 일정
+      </div>
+
+      <p>
+        언제나 밝은 웃음과 넘치는 호기심으로 주변을
+        소란스럽게 만드는 황자.
+
+        신비로운 소문이나 기묘한 이야기를 발견하면
+        눈을 반짝이며 달려들곤 한다.
+      </p>
+
+      <p>
+        감정 표현이 풍부하고 눈물도 많아 툭하면 울먹이지만,
+        새로운 흥밋거리가 생기면 언제 그랬냐는 듯
+        금세 활기를 되찾는다.
+      </p>
+
+      <blockquote>
+        “리온 파르테인이에요! 편하게 리온이라고 불러주셔도 돼요!”
+      </blockquote>
+
+      <button type="button" class="prince-next" data-prince="0">
+        ← 제1황자
+      </button>
+      <button type="button" class="prince-next" data-prince="2">
+        제3황자 기록 →
+      </button>
+    </article>
+
+    <!-- 제3황자 : 열람 제한 -->
+    <article class="prince-profile glitch" hidden>
+      <div class="archive-label">IMPERIAL ARCHIVE / ERROR</div>
+
+      <h3 style="color:#e58a96;">
+        <span class="erased">제 3황자</span>
+      </h3>
+
+      <p style="font-family:monospace;">
+        ▓▓▓ 기록 복원 실패 ▓▓▓<br>
+        성명: ███████<br>
+        신분: 제3황자<br>
+        생존 여부: ████<br>
+        기록 상태: 열람 제한
+      </p>
+
+      <div class="red-line">
+        <p>……이런 황자가 있었던가?</p>
+        <p>
+          황실 명부의 마지막 장. 누군가 여러 번 지워 낸 이름 위로
+          붉은 잉크의 흔적만이 남아 있다.
+        </p>
+        <p>기록에 없는 자를 찾지 마시오.</p>
+      </div>
+
+      <button type="button" class="prince-next" data-prince="1">
+        ← 이전 기록으로
+      </button>
+    </article>
+  </details>
+</section>
+
+<!-- 황궁의 사람들 -->
+<section id="characters" class="world">
+  <div class="section-label">THE COURT</div>
+  <h2>황궁의 사람들</h2>
+  <div class="gold-line"></div>
+
+  <div class="character-grid">
+
+    <!-- 타국의 공주님들 : 시종 바로 앞칸 -->
+    <div class="character-card">
+      <div class="symbol">♕</div>
+      <h3>타국의 공주님들</h3>
+      <p>각기 다른 왕국에서 온 공주님들</p>
+    </div>
+
+    <!-- 시종 -->
+    <div class="character-card">
+      <div class="symbol">✧</div>
+      <h3>시종</h3>
+      <p>황실의 곁을 지키는 사람들</p>
+    </div>
+
+    <!-- 근위 기사 -->
+    <div class="character-card">
+      <div class="symbol">⚔</div>
+      <h3>근위 기사</h3>
+      <p>황궁과 황실을 수호하는 사람들</p>
+    </div>
+
+    <!-- 궁정 마법사 -->
+    <div class="character-card">
+      <div class="symbol">❀</div>
+      <h3>궁정 마법사</h3>
+      <p>오래된 마법을 연구하는 사람들</p>
+    </div>
+
+    <!-- 귀족 -->
+    <div class="character-card">
+      <div class="symbol">♧</div>
+      <h3>귀족</h3>
+      <p>각자의 영지를 다스리는 가문들</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- 모집 안내 -->
+<section id="recruit" class="recruit">
+  <div class="section-label">NEW BEGINNING</div>
+  <h2>새로운 인물을 기다립니다</h2>
+  <div class="gold-line"></div>
+
+  <div class="recruit-box">
+    <p class="description">
+      이 제국의 이야기에 함께할 준비가 되셨나요?<br>
+      당신만의 인물로 제국의 한 페이지를 채워주세요.
+    </p>
+    <button onclick="alert('모집 안내는 추후 추가될 예정입니다.')">
+      모집 안내 확인하기
+    </button>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  ✧ ETERNAL KINGDOM ✧
+  <p>THE STORY BEGINS WITH YOU.</p>
+</footer>
+
+<script>
+(() => {
+  const book = document.getElementById('royal-book');
+  const profiles = book.querySelectorAll('.prince-profile');
+  const tabs = book.querySelectorAll('.prince-tabs button');
+
+  book.querySelectorAll('button[data-prince]').forEach(button => {
+    button.addEventListener('click', () => {
+      const index = Number(button.dataset.prince);
+
+      profiles.forEach((profile, i) => {
+        profile.hidden = i !== index;
+      });
+
+      tabs.forEach((tab, i) => {
+        tab.setAttribute('aria-pressed', String(i === index));
+      });
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
